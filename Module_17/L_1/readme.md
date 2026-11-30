@@ -41,5 +41,14 @@
 
 ### Решение:
 
-Настроил ssh ключ
+Настроил ssh ключ, команда для проверки ``` ssh -T git@github.com ```
+
 <img width="944" height="50" alt="image" src="https://github.com/user-attachments/assets/891e8e9a-4dfe-420a-926c-26b32030e0c0" />
+
+1.
+
+<img width="635" height="130" alt="image" src="https://github.com/user-attachments/assets/a419ba98-3cdd-425b-8d38-9aad10701c81" />
+
+2. ``` ansible-galaxy install -r requirements.yml -p roles/ ```
+
+<img width="762" height="117" alt="image" src="https://github.com/user-attachments/assets/dd4b6323-6fa7-47f0-839e-d324afb96ef8" />
