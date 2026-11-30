@@ -52,3 +52,7 @@
 2. ``` ansible-galaxy install -r requirements.yml -p roles/ ```
 
 <img width="762" height="117" alt="image" src="https://github.com/user-attachments/assets/dd4b6323-6fa7-47f0-839e-d324afb96ef8" />
+
+3. ``` ansible-galaxy role init vector-role ```
+
+<img width="599" height="49" alt="image" src="https://github.com/user-attachments/assets/3cb5d3c8-7fac-4f5d-8ea7-f4b997f94a83" />
