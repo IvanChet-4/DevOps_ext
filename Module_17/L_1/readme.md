@@ -41,3 +41,5 @@
 
 ### Решение:
 
+Настроил ssh ключ
+<img width="944" height="50" alt="image" src="https://github.com/user-attachments/assets/891e8e9a-4dfe-420a-926c-26b32030e0c0" />
