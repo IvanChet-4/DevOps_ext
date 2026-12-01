@@ -103,6 +103,8 @@ git push origin 1.0.0
 Репозиторий с role [lighthouse-role](https://github.com/IvanChet-4/lighthouse-role)  
 Репозиторий с role [vector-role](https://github.com/IvanChet-4/vector-role)  
 Ссылка на playbook [site.yml](https://github.com/IvanChet-4/DevOps_ext/blob/main/Module_17/L_1/site.yml)  
+Репозиторий с [playbook](https://github.com/IvanChet-4/DevOps_ext/tree/main/Module_17/L_1)
+
 
 ``` ansible-playbook -i inventory/prod.yml site.yml -K --check ```
 <img width="1140" height="681" alt="image" src="https://github.com/user-attachments/assets/1c18cafb-82ce-4b40-b5d8-8ab14fd9af3e" />
