@@ -63,4 +63,17 @@
 
 
 8.
+```
+cd vector-role
+git init
+git add .
+git commit -m "feat: add vector-role"
+git branch -M main
+git remote add origin git@github.com:IvanChet-4/vector-role.git
+git push -u origin main
+
+# Проставляем семантический тег
+git tag 1.0.0
+git push origin 1.0.0
+ ```
 <img width="756" height="335" alt="image" src="https://github.com/user-attachments/assets/4b0ce2d7-fcfc-453e-a32a-07f77ce40d50" />
