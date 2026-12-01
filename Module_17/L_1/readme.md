@@ -97,5 +97,6 @@ git push origin 1.0.0
 
 11.
 
-[lighthouse-role](https://github.com/IvanChet-4/lighthouse-role)
-[vector-role](https://github.com/IvanChet-4/vector-role)
+Репозиторий с role [lighthouse-role](https://github.com/IvanChet-4/lighthouse-role)  
+Репозиторий с role [vector-role](https://github.com/IvanChet-4/vector-role)  
+Ссылка на playbook [site.yml](https://github.com/IvanChet-4/DevOps_ext/blob/main/Module_17/L_1/site.yml)  
