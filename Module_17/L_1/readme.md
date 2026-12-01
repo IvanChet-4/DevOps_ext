@@ -53,11 +53,11 @@
 
 <img width="762" height="117" alt="image" src="https://github.com/user-attachments/assets/dd4b6323-6fa7-47f0-839e-d324afb96ef8" />
 
-3. ``` ansible-galaxy role init vector-role ```
+3. ``` ansible-galaxy role init vector-role ``` + шаги 4,5,6
 
 <img width="599" height="49" alt="image" src="https://github.com/user-attachments/assets/3cb5d3c8-7fac-4f5d-8ea7-f4b997f94a83" />
 
-7. ``` ansible-galaxy role init lighthouse-role ```
+7. ``` ansible-galaxy role init lighthouse-role ``` + шаги 4,5,6
 
 <img width="630" height="52" alt="image" src="https://github.com/user-attachments/assets/a34e2de2-b733-47c5-8681-758918d702e4" />
 
