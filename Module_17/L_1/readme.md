@@ -95,6 +95,9 @@ git push origin 1.0.0
 
 Обновление [requirements.yml](https://github.com/IvanChet-4/DevOps_ext/blob/main/Module_17/L_1/requirements.yml)
 
+9, 10  
+Ссылка на playbook [site.yml](https://github.com/IvanChet-4/DevOps_ext/blob/main/Module_17/L_1/site.yml)   
+
 11.
 
 Репозиторий с role [lighthouse-role](https://github.com/IvanChet-4/lighthouse-role)  
