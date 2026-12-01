@@ -1,0 +1,23 @@
+---
+- name: Install ClickHouse
+  hosts: clickhouse
+  roles:
+    - clickhouse
+
+- name: Install Vector
+  hosts: vector
+  roles:
+    - vector
+
+- name: Install Lighthouse
+  hosts: lighthouse
+  pre_tasks:
+    - name: Install Lighthouse dependencies (Nginx and Git)
+      ansible.builtin.yum:
+        name:
+          - nginx
+          - git
+        state: present
+      become: true
+  roles:
+    - lighthouse
