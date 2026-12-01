@@ -60,3 +60,7 @@
 7. ``` ansible-galaxy role init lighthouse-role ```
 
 <img width="630" height="52" alt="image" src="https://github.com/user-attachments/assets/a34e2de2-b733-47c5-8681-758918d702e4" />
+
+
+8.
+<img width="756" height="335" alt="image" src="https://github.com/user-attachments/assets/4b0ce2d7-fcfc-453e-a32a-07f77ce40d50" />
