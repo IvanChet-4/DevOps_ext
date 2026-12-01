@@ -93,5 +93,9 @@ git push origin 1.0.0
 
 <img width="796" height="332" alt="image" src="https://github.com/user-attachments/assets/39a653df-8df0-4e08-84e7-ec8c67946800" />
 
-
 Обновление [requirements.yml](https://github.com/IvanChet-4/DevOps_ext/blob/main/Module_17/L_1/requirements.yml)
+
+11.
+
+[lighthouse-role](https://github.com/IvanChet-4/lighthouse-role)
+[vector-role](https://github.com/IvanChet-4/vector-role)
