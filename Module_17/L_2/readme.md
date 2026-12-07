@@ -204,6 +204,8 @@ mkdir -p library
 cp my_own_module.py library/
 ```
 
+[playbook.yml](https://github.com/IvanChet-4/DevOps_ext/blob/main/Module_17/L_2/playbook.yml)
+
 **Шаг 6.** Проверьте через playbook на идемпотентность.
 
 ```
