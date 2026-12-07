@@ -224,19 +224,26 @@ ansible-playbook playbook.yml
 
 **Шаг 9.** В эту collection перенесите свой module в соответствующую директорию.
 
+```
 cd my_own_namespace/yandex_cloud_elk
 mkdir -p plugins/modules
 cp ~/M17/L2/ansible/my_own_module.py plugins/modules/
+```
 
 **Шаг 10.** Single task playbook преобразуйте в single task role и перенесите в collection. У role должны быть default всех параметров module.
 
+```
 cd roles
 ansible-galaxy role init my_own_role
+```
 
 <img width="1841" height="97" alt="image" src="https://github.com/user-attachments/assets/67d01e55-dc74-472a-ba9a-aad690155a1a" />
 
+```
 cd ..
-roles/my_own_role/defaults/main.yml
+```
+roles/my_own_role/defaults/[main.yml](https://github.com/IvanChet-4/DevOps_ext/blob/main/Module_17/L_2/main.yml)
+
 
 **Шаг 11.** Создайте playbook для использования этой role.
 
