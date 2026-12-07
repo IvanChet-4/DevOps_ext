@@ -44,6 +44,8 @@
 
 **Шаг 1.** В виртуальном окружении создайте новый `my_own_module.py` файл.
 
+<img width="627" height="45" alt="image" src="https://github.com/user-attachments/assets/ab3d2242-c9f5-467c-a85b-43f758bb29ea" />
+
 **Шаг 2.** Наполните его содержимым:
 
 ```python
@@ -183,6 +185,8 @@ if __name__ == '__main__':
     main()
 ```
 Или возьмите это наполнение [из статьи](https://docs.ansible.com/ansible/latest/dev_guide/developing_modules_general.html#creating-a-module).
+
+<img width="627" height="45" alt="image" src="https://github.com/user-attachments/assets/bae63b89-696d-4d76-b564-dd55f83f1ae2" />
 
 **Шаг 3.** Заполните файл в соответствии с требованиями Ansible так, чтобы он выполнял основную задачу: module должен создавать текстовый файл на удалённом хосте по пути, определённом в параметре `path`, с содержимым, определённым в параметре `content`.
 
