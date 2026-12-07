@@ -199,7 +199,16 @@ if __name__ == '__main__':
 
 **Шаг 5.** Напишите single task playbook и используйте module в нём.
 
+```
+mkdir -p library
+cp my_own_module.py library/
+```
+
 **Шаг 6.** Проверьте через playbook на идемпотентность.
+
+```
+ansible-playbook playbook.yml
+```
 
 <img width="1860" height="365" alt="image" src="https://github.com/user-attachments/assets/5987d4c8-1938-4acd-80b9-02df0e09027c" />
 
