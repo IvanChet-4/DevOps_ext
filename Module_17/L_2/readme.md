@@ -3,9 +3,13 @@
 ## Подготовка к выполнению
 
 1. Создайте пустой публичный репозиторий в своём любом проекте: `my_own_collection`.
+
 <img width="531" height="293" alt="image" src="https://github.com/user-attachments/assets/8f468e56-e3b0-4372-a0ed-f2851f802401" />
-2. Скачайте репозиторий Ansible: `git clone https://github.com/ansible/ansible.git` по любому, удобному вам пути.
+
+2. Скачайте репозиторий Ansible: `git clone https://github.com/ansible/ansible.git` по любому, удобному вам пути.  
+
 <img width="890" height="192" alt="image" src="https://github.com/user-attachments/assets/32130ef2-68ff-45e4-80ea-e3427f839f86" />
+
 3. Зайдите в директорию Ansible: `cd ansible`.
 4. Создайте виртуальное окружение: `python3 -m venv venv`.
 5. Активируйте виртуальное окружение: `. venv/bin/activate`. Дальнейшие действия производятся только в виртуальном окружении.
