@@ -1,0 +1,6 @@
+{
+    "ANSIBLE_MODULE_ARGS": {
+        "path": "/tmp/test_local.txt",
+        "content": "Hello from local module test!"
+    }
+}
