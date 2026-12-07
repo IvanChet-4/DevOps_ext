@@ -298,6 +298,10 @@ ansible-playbook site.yml
 
 **Шаг 17.** В ответ необходимо прислать ссылки на collection и tar.gz архив, а также скриншоты выполнения пунктов 4, 6, 15 и 16.
 
+[collection](https://github.com/IvanChet-4/my_own_collection)
+[1.0.0.tar.gz](https://github.com/IvanChet-4/my_own_collection/archive/refs/tags/1.0.0.tar.gz)
+[Скриншоты](https://github.com/IvanChet-4/DevOps_ext/edit/main/Module_17/L_2/readme.md)
+
 ## Необязательная часть
 
 1. Реализуйте свой модуль для создания хостов в Yandex Cloud.
