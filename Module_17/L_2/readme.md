@@ -11,9 +11,20 @@
 <img width="890" height="192" alt="image" src="https://github.com/user-attachments/assets/32130ef2-68ff-45e4-80ea-e3427f839f86" />
 
 3. Зайдите в директорию Ansible: `cd ansible`.
+
+<img width="585" height="67" alt="image" src="https://github.com/user-attachments/assets/321e6747-48de-46a3-bfec-5a280db3ba78" />
+
 4. Создайте виртуальное окружение: `python3 -m venv venv`.
+
+<img width="798" height="59" alt="image" src="https://github.com/user-attachments/assets/58f0ce69-29ef-4091-96c3-439aeb56bf7f" />
+
 5. Активируйте виртуальное окружение: `. venv/bin/activate`. Дальнейшие действия производятся только в виртуальном окружении.
+
+<img width="721" height="48" alt="image" src="https://github.com/user-attachments/assets/7fd0b622-b376-4fe6-ad76-6fc156fb4e75" />
+
 6. Установите зависимости `pip install -r requirements.txt`.
+
+
 7. Запустите настройку окружения `. hacking/env-setup`.
 8. Если все шаги прошли успешно — выйдите из виртуального окружения `deactivate`.
 9. Ваше окружение настроено. Чтобы запустить его, нужно находиться в директории `ansible` и выполнить конструкцию `. venv/bin/activate && . hacking/env-setup`.
