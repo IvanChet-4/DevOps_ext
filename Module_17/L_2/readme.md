@@ -216,7 +216,11 @@ ansible-playbook playbook.yml
 
 **Шаг 7.** Выйдите из виртуального окружения.
 
+<img width="520" height="56" alt="image" src="https://github.com/user-attachments/assets/49ff1fe4-58a0-4489-8555-daf43ddc9d6d" />
+
 **Шаг 8.** Инициализируйте новую collection: `ansible-galaxy collection init my_own_namespace.yandex_cloud_elk`.
+
+<img width="1858" height="93" alt="image" src="https://github.com/user-attachments/assets/dafdb411-a7da-45bb-bb70-360713c1a57d" />
 
 **Шаг 9.** В эту collection перенесите свой module в соответствующую директорию.
 
