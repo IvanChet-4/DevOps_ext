@@ -247,6 +247,16 @@ roles/my_own_role/defaults/[main.yml](https://github.com/IvanChet-4/DevOps_ext/b
 
 **Шаг 11.** Создайте playbook для использования этой role.
 
+roles/my_own_role/tasks/main.yml
+
+```
+---
+- name: Create text file using custom module
+  my_own_namespace.yandex_cloud_elk.my_own_module:
+    path: "{{ my_own_module_path }}"
+    content: "{{ my_own_module_content }}"
+```
+
 **Шаг 12.** Заполните всю документацию по collection, выложите в свой репозиторий, поставьте тег `1.0.0` на этот коммит.
 
 **Шаг 13.** Создайте .tar.gz этой collection: `ansible-galaxy collection build` в корневой директории collection.
