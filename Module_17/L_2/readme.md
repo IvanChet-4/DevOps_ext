@@ -201,6 +201,8 @@ if __name__ == '__main__':
 
 **Шаг 6.** Проверьте через playbook на идемпотентность.
 
+<img width="1860" height="365" alt="image" src="https://github.com/user-attachments/assets/5987d4c8-1938-4acd-80b9-02df0e09027c" />
+
 **Шаг 7.** Выйдите из виртуального окружения.
 
 **Шаг 8.** Инициализируйте новую collection: `ansible-galaxy collection init my_own_namespace.yandex_cloud_elk`.
