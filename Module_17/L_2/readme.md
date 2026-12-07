@@ -276,6 +276,13 @@ git push -u origin main --tags
 
 **Шаг 14.** Создайте ещё одну директорию любого наименования, перенесите туда single task playbook и архив c collection.
 
+```
+mkdir -p ~/test_collection_run && cd ~/test_collection_run
+cp ~/M17/L2/ansible/my_own_namespace/yandex_cloud_elk/my_own_namespace-yandex_cloud_elk-1.0.0.tar.gz .
+```
+
+[site.yml](https://github.com/IvanChet-4/DevOps_ext/blob/main/Module_17/L_2/site.yml)
+
 **Шаг 15.** Установите collection из локального архива: `ansible-galaxy collection install <archivename>.tar.gz`.
 
 **Шаг 16.** Запустите playbook, убедитесь, что он работает.
