@@ -268,6 +268,7 @@ git tag 1.0.0
 git remote add origin https://github.com/IvanChet-4/my_own_collection.git
 git push -u origin main --tags
 ```
+Репозиторий [my_own_collection](https://github.com/IvanChet-4/my_own_collection)
 
 **Шаг 13.** Создайте .tar.gz этой collection: `ansible-galaxy collection build` в корневой директории collection.
 
