@@ -272,6 +272,8 @@ git push -u origin main --tags
 
 **Шаг 13.** Создайте .tar.gz этой collection: `ansible-galaxy collection build` в корневой директории collection.
 
+<img width="1855" height="108" alt="image" src="https://github.com/user-attachments/assets/4ae5df39-c63d-4e88-8976-8693dfc35410" />
+
 **Шаг 14.** Создайте ещё одну директорию любого наименования, перенесите туда single task playbook и архив c collection.
 
 **Шаг 15.** Установите collection из локального архива: `ansible-galaxy collection install <archivename>.tar.gz`.
