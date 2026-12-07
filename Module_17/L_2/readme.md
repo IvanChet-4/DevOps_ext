@@ -285,7 +285,16 @@ cp ~/M17/L2/ansible/my_own_namespace/yandex_cloud_elk/my_own_namespace-yandex_cl
 
 **Шаг 15.** Установите collection из локального архива: `ansible-galaxy collection install <archivename>.tar.gz`.
 
+ansible-galaxy collection install my_own_namespace-yandex_cloud_elk-1.0.0.tar.gz
+
+<img width="1864" height="208" alt="image" src="https://github.com/user-attachments/assets/e0087cbc-391b-4b6b-b597-429ee1a1af3e" />
+
 **Шаг 16.** Запустите playbook, убедитесь, что он работает.
+
+ansible-playbook site.yml
+
+<img width="1864" height="291" alt="image" src="https://github.com/user-attachments/assets/b393963e-3475-472b-b47c-538217982227" />
+
 
 **Шаг 17.** В ответ необходимо прислать ссылки на collection и tar.gz архив, а также скриншоты выполнения пунктов 4, 6, 15 и 16.
 
