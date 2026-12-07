@@ -259,6 +259,16 @@ roles/my_own_role/tasks/main.yml
 
 **Шаг 12.** Заполните всю документацию по collection, выложите в свой репозиторий, поставьте тег `1.0.0` на этот коммит.
 
+```
+git init
+git branch -M main
+git add .
+git commit -m "Release collection version 1.0.0"
+git tag 1.0.0
+git remote add origin https://github.com/IvanChet-4/my_own_collection.git
+git push -u origin main --tags
+```
+
 **Шаг 13.** Создайте .tar.gz этой collection: `ansible-galaxy collection build` в корневой директории collection.
 
 **Шаг 14.** Создайте ещё одну директорию любого наименования, перенесите туда single task playbook и архив c collection.
