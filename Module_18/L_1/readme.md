@@ -4,6 +4,8 @@
 
 1. В Yandex Cloud создайте новый инстанс (4CPU4RAM) на основе образа `jetbrains/teamcity-server`.
 
+<img width="926" height="603" alt="image" src="https://github.com/user-attachments/assets/680b60a1-7825-4a7c-860e-98c3562296f4" />
+
 2. Дождитесь запуска teamcity, выполните первоначальную настройку.
 
 3. Создайте ещё один инстанс (2CPU4RAM) на основе образа `jetbrains/teamcity-agent`. Пропишите к нему переменную окружения `SERVER_URL: "http://<teamcity_url>:8111"`.
