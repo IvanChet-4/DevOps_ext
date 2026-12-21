@@ -3,10 +3,17 @@
 ## Подготовка к выполнению
 
 1. В Yandex Cloud создайте новый инстанс (4CPU4RAM) на основе образа `jetbrains/teamcity-server`.
+
 2. Дождитесь запуска teamcity, выполните первоначальную настройку.
+
 3. Создайте ещё один инстанс (2CPU4RAM) на основе образа `jetbrains/teamcity-agent`. Пропишите к нему переменную окружения `SERVER_URL: "http://<teamcity_url>:8111"`.
+
 4. Авторизуйте агент.
+
 5. Сделайте fork [репозитория](https://github.com/aragastmatb/example-teamcity).
+
+[Форк example-teamcity](https://github.com/IvanChet-4/example-teamcity)
+
 6. Создайте VM (2CPU4RAM) и запустите [playbook](./infrastructure).
 
 ## Основная часть
