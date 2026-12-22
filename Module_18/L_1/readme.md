@@ -46,8 +46,7 @@
 
 4. Поменяйте условия сборки: если сборка по ветке `master`, то должен происходит `mvn clean deploy`, иначе `mvn clean test`.
 
-<img width="999" height="626" alt="image" src="https://github.com/user-attachments/assets/b1c4cad1-2029-4ab7-8bd0-7485f510b8d3" />
-
+<img width="1054" height="701" alt="image" src="https://github.com/user-attachments/assets/002096a2-0573-4e8e-8e86-b45b75e5146d" />
 
 5. Для deploy будет необходимо загрузить [settings.xml](./teamcity/settings.xml) в набор конфигураций maven у teamcity, предварительно записав туда креды для подключения к nexus.
 
