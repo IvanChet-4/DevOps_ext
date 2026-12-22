@@ -57,7 +57,13 @@
 <img width="1372" height="690" alt="image" src="https://github.com/user-attachments/assets/760af215-83c6-4a2f-8e9d-3609106125a3" />
 
 7. Запустите сборку по master, убедитесь, что всё прошло успешно и артефакт появился в nexus.
+
+<img width="1316" height="258" alt="image" src="https://github.com/user-attachments/assets/114eef67-2e5f-402c-9d5d-25d050ccb6d9" />
+
 8. Мигрируйте `build configuration` в репозиторий.
+
+![Uploading image.png…]()
+
 9. Создайте отдельную ветку `feature/add_reply` в репозитории.
 10. Напишите новый метод для класса Welcomer: метод должен возвращать произвольную реплику, содержащую слово `hunter`.
 11. Дополните тест для нового метода на поиск слова `hunter` в новой реплике.
