@@ -85,6 +85,9 @@
 <img width="1325" height="224" alt="image" src="https://github.com/user-attachments/assets/b68b25ea-572e-44c2-bd24-3cf262daaee6" />
 
 14. Внесите изменения из произвольной ветки `feature/add_reply` в `master` через `Merge`.
+
+<img width="1023" height="220" alt="image" src="https://github.com/user-attachments/assets/e56ed0c0-73ef-4bc8-8d11-90f61f66ee4e" />
+
 15. Убедитесь, что нет собранного артефакта в сборке по ветке `master`.
 16. Настройте конфигурацию так, чтобы она собирала `.jar` в артефакты сборки.
 17. Проведите повторную сборку мастера, убедитесь, что сбора прошла успешно и артефакты собраны.
