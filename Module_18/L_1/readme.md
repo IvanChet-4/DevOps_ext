@@ -53,6 +53,9 @@
 <img width="1333" height="536" alt="image" src="https://github.com/user-attachments/assets/b0602aad-7005-43dd-8c7a-11afc76eb5d6" />
 
 6. В pom.xml необходимо поменять ссылки на репозиторий и nexus.
+
+<img width="1372" height="690" alt="image" src="https://github.com/user-attachments/assets/760af215-83c6-4a2f-8e9d-3609106125a3" />
+
 7. Запустите сборку по master, убедитесь, что всё прошло успешно и артефакт появился в nexus.
 8. Мигрируйте `build configuration` в репозиторий.
 9. Создайте отдельную ветку `feature/add_reply` в репозитории.
