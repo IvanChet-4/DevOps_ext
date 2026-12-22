@@ -62,7 +62,7 @@
 
 8. Мигрируйте `build configuration` в репозиторий.
 
-![Uploading image.png…]()
+<img width="1013" height="856" alt="image" src="https://github.com/user-attachments/assets/01472850-72d1-4969-a0f3-bbea209fe8ef" />
 
 9. Создайте отдельную ветку `feature/add_reply` в репозитории.
 10. Напишите новый метод для класса Welcomer: метод должен возвращать произвольную реплику, содержащую слово `hunter`.
