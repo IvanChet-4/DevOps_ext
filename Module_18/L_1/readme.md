@@ -22,6 +22,9 @@
 
 6. Создайте VM (2CPU4RAM) и запустите [playbook](./infrastructure).
 
+<img width="1198" height="844" alt="image" src="https://github.com/user-attachments/assets/447044ad-451f-48f5-b2f1-3aaebbffd046" />
+
+
 ## Основная часть
 
 1. Создайте новый проект в teamcity на основе fork.
