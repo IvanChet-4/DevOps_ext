@@ -69,8 +69,17 @@
 [feature/add_reply](https://github.com/IvanChet-4/example-teamcity/blob/feature/add_reply/.gitignore)
 
 10. Напишите новый метод для класса Welcomer: метод должен возвращать произвольную реплику, содержащую слово `hunter`.
+
+[Welcomer.java](https://github.com/IvanChet-4/example-teamcity/blob/feature/add_reply/src/main/java/plaindoll/Welcomer.java)
+
 11. Дополните тест для нового метода на поиск слова `hunter` в новой реплике.
+
+[WelcomerTest.java](https://github.com/IvanChet-4/example-teamcity/blob/feature/add_reply/src/test/java/plaindoll/WelcomerTest.java)
+
 12. Сделайте push всех изменений в новую ветку репозитория.
+
+[feature/add_reply](https://github.com/IvanChet-4/example-teamcity/tree/feature/add_reply/src)
+
 13. Убедитесь, что сборка самостоятельно запустилась, тесты прошли успешно.
 14. Внесите изменения из произвольной ветки `feature/add_reply` в `master` через `Merge`.
 15. Убедитесь, что нет собранного артефакта в сборке по ветке `master`.
