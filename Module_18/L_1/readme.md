@@ -65,6 +65,9 @@
 <img width="1013" height="856" alt="image" src="https://github.com/user-attachments/assets/01472850-72d1-4969-a0f3-bbea209fe8ef" />
 
 9. Создайте отдельную ветку `feature/add_reply` в репозитории.
+
+[feature/add_reply](https://github.com/IvanChet-4/example-teamcity/blob/feature/add_reply/.gitignore)
+
 10. Напишите новый метод для класса Welcomer: метод должен возвращать произвольную реплику, содержащую слово `hunter`.
 11. Дополните тест для нового метода на поиск слова `hunter` в новой реплике.
 12. Сделайте push всех изменений в новую ветку репозитория.
