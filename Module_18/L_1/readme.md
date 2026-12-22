@@ -45,7 +45,13 @@
 <img width="1794" height="582" alt="image" src="https://github.com/user-attachments/assets/555af998-01ef-4fcc-8717-4769e75d8805" />
 
 4. Поменяйте условия сборки: если сборка по ветке `master`, то должен происходит `mvn clean deploy`, иначе `mvn clean test`.
+
+<img width="766" height="591" alt="image" src="https://github.com/user-attachments/assets/c9dcf7cc-5dda-485d-b186-0d527a7d5a6a" />
+
 5. Для deploy будет необходимо загрузить [settings.xml](./teamcity/settings.xml) в набор конфигураций maven у teamcity, предварительно записав туда креды для подключения к nexus.
+
+<img width="1333" height="536" alt="image" src="https://github.com/user-attachments/assets/b0602aad-7005-43dd-8c7a-11afc76eb5d6" />
+
 6. В pom.xml необходимо поменять ссылки на репозиторий и nexus.
 7. Запустите сборку по master, убедитесь, что всё прошло успешно и артефакт появился в nexus.
 8. Мигрируйте `build configuration` в репозиторий.
