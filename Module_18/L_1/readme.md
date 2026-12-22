@@ -81,6 +81,9 @@
 [feature/add_reply](https://github.com/IvanChet-4/example-teamcity/tree/feature/add_reply/src)
 
 13. Убедитесь, что сборка самостоятельно запустилась, тесты прошли успешно.
+
+<img width="1325" height="224" alt="image" src="https://github.com/user-attachments/assets/b68b25ea-572e-44c2-bd24-3cf262daaee6" />
+
 14. Внесите изменения из произвольной ветки `feature/add_reply` в `master` через `Merge`.
 15. Убедитесь, что нет собранного артефакта в сборке по ветке `master`.
 16. Настройте конфигурацию так, чтобы она собирала `.jar` в артефакты сборки.
