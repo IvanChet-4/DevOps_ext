@@ -28,6 +28,9 @@
 ## Основная часть
 
 1. Создайте новый проект в teamcity на основе fork.
+
+<img width="1098" height="864" alt="image" src="https://github.com/user-attachments/assets/81f7a76e-022f-46fa-9b89-f9c2b3d10291" />
+
 2. Сделайте autodetect конфигурации.
 3. Сохраните необходимые шаги, запустите первую сборку master.
 4. Поменяйте условия сборки: если сборка по ветке `master`, то должен происходит `mvn clean deploy`, иначе `mvn clean test`.
